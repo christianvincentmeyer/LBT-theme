@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "lbt_headline_block_EWYMiR": {
@@ -5,15 +14,15 @@
       "name": "LBT Headline Block",
       "settings": {
         "heading_size": "h1",
-        "headline": "Cycling and Camping Adventures",
-        "subhead": "In the Hudson Valley, Catskill Mountains, and Beyond"
+        "headline": "Curated Adventures on 2 Wheels",
+        "subhead": "Experience the Hudson Valley and Catskill Mountains with Lichen Bike Tours. Our guided cycling and camping trips connect you with fellow riders, local businesses, and routes you'll love. "
       }
     },
     "lbt_hero_image_V4T6WN": {
       "type": "LBT-HeroImage",
       "name": "LBT HeroImage",
       "settings": {
-        "image": "shopify:\/\/shop_images\/Website_Hero_Image_169.png",
+        "image": "shopify://shop_images/Website_Hero_Image_169.png",
         "photo_credit": "",
         "color_scheme": "scheme-1"
       }
@@ -24,9 +33,9 @@
         "heading_CnQgeA": {
           "type": "heading",
           "settings": {
-            "heading": "What We Offer",
+            "heading": "Comfy Camping Rides",
             "heading_size": "h1",
-            "isAnchor": "isAnchor",
+            "isAnchor": "default",
             "anchorLabel": "What We Offer",
             "anchorID": "What"
           }
@@ -34,14 +43,14 @@
         "text_QiQHL3": {
           "type": "text",
           "settings": {
-            "text": "<p>Lichen Bike Tours offers small group guided cycling trips with overnight camping where riders use the frame of their bicycle to carry their own shelter, sleep, and meals. LBT takes care of every detail before and during the trip so that riders can focus on enjoying the adventure with their fellow riders. <\/p><p>Our 2026 season includes:<\/p><ul><li>Three WEEKEND OVERNIGHTERS that are BEGINNER FRIENDLY<\/li><li>6 Days, 5 Nights of CYCLING, CAMPING & SWIMMING in the Catskill Mountains <\/li><li>One vehicle supported COMFY OVERNIGHTER with COOKED MEALS<\/li><li>Gravel + MTB Riding in the Taconic Mountains -- No Overnight Required! <\/li><li>CUSTOM PRIVATE BIKEPACKING TOURS For Hire<\/li><\/ul><p>Our trips depart on 2 wheels from Hudson, NY, which is train-accessible on Amtrak. <\/p>"
+            "text": "<p>The riding avoids hills and the campgrounds have a lot of comforts that make these trips feel like vacations upstate. They're ideal for beginners and experienced riders who want a relaxed trip with lots of time off the bike.&nbsp;</p><p></p>"
           }
         },
         "button_CCJkdK": {
           "type": "button",
           "settings": {
-            "button_label": "",
-            "button_link": "",
+            "button_label": "See the Rides",
+            "button_link": "shopify://collections/comfy-camping-trips",
             "button_style_secondary": false,
             "button_new_tab": false,
             "button_label_2": "",
@@ -62,19 +71,76 @@
         "content_alignment": "left",
         "color_scheme": "",
         "full_width": true,
-        "padding_top": 16,
-        "padding_bottom": 40
+        "padding_top": 80,
+        "padding_bottom": 100
+      }
+    },
+    "lbt_hero_image_WAJ7XV": {
+      "type": "LBT-HeroImage",
+      "name": "LBT HeroImage",
+      "settings": {
+        "image": "shopify://shop_images/rusticrides_hero.jpg",
+        "photo_credit": "",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "rich_text_LWqzVj": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_fGJbRw": {
+          "type": "heading",
+          "settings": {
+            "heading": "Rustic Hilly Bikepacking",
+            "heading_size": "h1",
+            "isAnchor": "default",
+            "anchorLabel": "What We Offer",
+            "anchorID": "What"
+          }
+        },
+        "text_hcfCDt": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Ride a little further, climb bigger hills, and enjoy primitive camping on these overnight trips. We aren't completely roughing it because each day will include a resupply stop in town.</p>"
+          }
+        },
+        "button_rzFbA6": {
+          "type": "button",
+          "settings": {
+            "button_label": "See the Rides",
+            "button_link": "shopify://collections/comfy-camping-trips",
+            "button_style_secondary": false,
+            "button_new_tab": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_new_tab_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_fGJbRw",
+        "text_hcfCDt",
+        "button_rzFbA6"
+      ],
+      "name": "What We Offer block",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 100
       }
     },
     "featured_collection_eW8kcY": {
       "type": "featured-collection",
       "settings": {
-        "title": "Book Space on Upcoming Trips",
+        "title": "2027 Season",
         "heading_size": "h1",
-        "description": "<p>Have a look at our <a href=\"\/pages\/faqs\" title=\"FAQs for LBT Trips\">FAQs for Trips with Lichen Bike Tours<\/a><\/p>",
+        "description": "<p>Check out each unique trip and find the one that's best for you (and your friends)</p>",
         "show_description": false,
         "description_style": "body",
-        "collection": "all-rides",
+        "collection": "2027-trips",
         "products_to_show": 2,
         "columns_desktop": 3,
         "full_width": false,
@@ -94,52 +160,108 @@
         "padding_bottom": 8
       }
     },
-    "rich_text_NwyAVH": {
-      "type": "rich-text",
+    "custom_liquid_YgBBkx": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<h2 style=\"\ntext-align:center;\npadding:0px\n\">\nRider Testimonials\n</h2>",
+        "color_scheme": "",
+        "padding_top": 64,
+        "padding_bottom": 24
+      }
+    },
+    "multicolumn_RKiLyY": {
+      "type": "multicolumn",
       "blocks": {
-        "heading_kN9HJL": {
-          "type": "heading",
+        "column_7i7QFL": {
+          "type": "column",
           "settings": {
-            "heading": "Who rides on a Lichen Bike Tours trip?",
-            "heading_size": "h1",
-            "isAnchor": "isAnchor",
-            "anchorLabel": "Who Signs Up?",
-            "anchorID": "Who"
+            "title": "Jackie",
+            "text": "<p>“Tyler made my husband’s first (and my second) bikepacking trip such a fun, memorable experience! He was so attentive to the needs of each individual in the group (not an easy feat) and of making sure we all had a good time.&nbsp;Thank you, Tyler - We look forward to our next trip!”</p>",
+            "link_label": "",
+            "link": ""
           }
         },
-        "text_j4QPiT": {
-          "type": "text",
+        "column_GARBk7": {
+          "type": "column",
           "settings": {
-            "text": "<p>Everyone on an LBT trip likes riding for hours at a time, being outdoors all day and night, and socializing on bikes and in camp. Riders have been all ages, races and genders. If you're interested in that, then Lichen Bike Tours is right for you!<\/p><p>Shorter trips usually have a few first-timers. Are you new to bike tours with camping? You might be:<\/p><ol><li>A cyclist who wants to do more camping <\/li><li>A camper who wants to do more cycling<\/li><li>New to both<\/li><\/ol><p> <\/p>"
+            "title": "Anonymous",
+            "text": "<p>“Tyler's planning was very thoughtful and well communicated, so it was easy to show up prepared and just enjoy the ride, the company, and camp. I appreciated the supportive group dynamic and getting to know my fellow riders, while having flexibility to do our own thing during unstructured time. Looking forward to future adventures!”</p>",
+            "link_label": "",
+            "link": ""
           }
         },
-        "button_9wkMtf": {
-          "type": "button",
+        "column_jyM4CM": {
+          "type": "column",
           "settings": {
-            "button_label": "",
-            "button_link": "",
-            "button_style_secondary": false,
-            "button_new_tab": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false,
-            "button_new_tab_secondary": false
+            "title": "Matt",
+            "text": "<p>“If you are looking to go on a bike packing trip in Eastern New York, Tyler and Lichen Bike Tours should be you first choice! During the trip, Tyler's calm, confident, easy-going, and inclusive demeanor help make strangers feel like instant long time friends. I had a blast and Tyler helped make sure my first trip was a successes and a core memory!”</p>",
+            "link_label": "",
+            "link": ""
           }
         }
       },
       "block_order": [
-        "heading_kN9HJL",
-        "text_j4QPiT",
-        "button_9wkMtf"
+        "column_7i7QFL",
+        "column_GARBk7",
+        "column_jyM4CM"
       ],
-      "name": "Who Signs Up block",
+      "name": "t:sections.multicolumn.presets.name",
       "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "left",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
         "color_scheme": "",
-        "full_width": true,
-        "padding_top": 8,
-        "padding_bottom": 52
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 0,
+        "padding_bottom": 84
+      }
+    },
+    "lbt_reviews_YB8XcB": {
+      "type": "LBT-Testimonials",
+      "blocks": {
+        "column_nPdM9n": {
+          "type": "column",
+          "settings": {
+            "name": "Henry",
+            "copy": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+          }
+        },
+        "column_CNXxxx": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/PXL_20250503_190007809.RAW-01.COVER_-_Edited.jpg",
+            "name": "Henry",
+            "copy": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+          }
+        },
+        "column_QapUCM": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/PXL_20250503_190007809.RAW-01.COVER_-_Edited.jpg",
+            "name": "Henry",
+            "copy": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+          }
+        }
+      },
+      "block_order": [
+        "column_nPdM9n",
+        "column_CNXxxx",
+        "column_QapUCM"
+      ],
+      "disabled": true,
+      "name": "LBT Reviews",
+      "settings": {
+        "headline": "What People are Saying",
+        "copy": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "color_scheme": ""
       }
     },
     "image_with_text_yHM6rY": {
@@ -155,7 +277,7 @@
         "text_NrjEVP": {
           "type": "text",
           "settings": {
-            "text": "<p>Our riders often use their own bicycle, bags, and camping equipment. To reflect this, our trip prices are low, but not too low. <\/p><p>LBT offers equipment rentals and connects you with a local bike shop that can fit you for a bike rental. Equipment rentals include assistance during the trip and a pre-trip packing session so that we are assured that you have the necessary equipment, it fits on your bike and doesn't interfere with your comfort while riding. <\/p><h3>Advice<\/h3><p>If you are very new to doing a camping trip on your bike and you feel like you want some help before you take a trip, then book time with Lichen Bike Tours to receive personalized advice, a list of specific equipment recommendations, and a lot of encouragement. These sessions are discounted when purchased with a trip. <\/p>",
+            "text": "<p>Our riders often use their own bicycle, bags, and camping equipment. To reflect this, our trip prices are low, but not too low. </p><p>LBT offers equipment rentals and connects you with a local bike shop that can fit you for a bike rental. Equipment rentals include assistance during the trip and a pre-trip packing session so that we are assured that you have the necessary equipment, it fits on your bike and doesn't interfere with your comfort while riding. </p><h3>Advice</h3><p>If you are very new to doing a camping trip on your bike and you feel like you want some help before you take a trip, then book time with Lichen Bike Tours to receive personalized advice, a list of specific equipment recommendations, and a lot of encouragement. These sessions are discounted when purchased with a trip. </p>",
             "text_style": "body"
           }
         },
@@ -177,7 +299,7 @@
       "disabled": true,
       "name": "Rentals and Advice block",
       "settings": {
-        "image": "shopify:\/\/shop_images\/8.jpg",
+        "image": "shopify://shop_images/8.jpg",
         "height": "small",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -190,121 +312,6 @@
         "mobile_content_alignment": "left",
         "padding_top": 36,
         "padding_bottom": 36
-      }
-    },
-    "rich_text_jG6bdL": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_7KKHrr": {
-          "type": "heading",
-          "settings": {
-            "heading": "Beebe & Beyond is an All-Day Gravel & Singletrack Ride",
-            "heading_size": "h1",
-            "isAnchor": "isAnchor",
-            "anchorLabel": "Beyond",
-            "anchorID": "Beyond"
-          }
-        },
-        "text_aCigEV": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Go <strong>Beyond<\/strong> Gravel Roads  -   Onto Singletrack Trails  -   In Beebe Hill State Forest <\/p><p>Saturday June 27th and Sunday June 28th | Choose Saturday or Sunday, or come both days! <\/p><p>Leaving from Hillsdale, NY, we ride up gravel roads, rising to the Taconic Mountains and high points in Beebe Hill and Harvey Mountain state forests. Riders can choose to stay on the gravel-only routes or venture onto chonky singletrack.<\/p>"
-          }
-        },
-        "button_baga8f": {
-          "type": "button",
-          "settings": {
-            "button_label": "All The Details",
-            "button_link": "shopify:\/\/pages\/beebe-beyond",
-            "button_style_secondary": false,
-            "button_new_tab": false,
-            "button_label_2": "Sign Up on BikeReg.com",
-            "button_link_2": "https:\/\/www.bikereg.com\/beebe-and-beyond-gravel-ramble",
-            "button_style_secondary_2": false,
-            "button_new_tab_secondary": true
-          }
-        }
-      },
-      "block_order": [
-        "heading_7KKHrr",
-        "text_aCigEV",
-        "button_baga8f"
-      ],
-      "disabled": true,
-      "name": "Beebe block",
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "left",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 8,
-        "padding_bottom": 52
-      }
-    },
-    "lbt_support_image_V8TtrJ": {
-      "type": "LBT-SupportImage",
-      "name": "Beebe SupportImage",
-      "settings": {
-        "image": "shopify:\/\/shop_images\/6_2d4c9223-2494-40fd-971a-bfa53a98f284.jpg",
-        "photo_credit": "",
-        "color_scheme": ""
-      }
-    },
-    "rich_text_BHJpFJ": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_bMYjFx": {
-          "type": "heading",
-          "settings": {
-            "heading": "Bikepacking in the Catskills could be your next adventure",
-            "heading_size": "h1",
-            "isAnchor": "isAnchor",
-            "anchorLabel": "Plan Your Own Bikepacking Trip",
-            "anchorID": "Bikepacking"
-          }
-        },
-        "text_rHzAgr": {
-          "type": "text",
-          "settings": {
-            "text": "<p>The Catskill Forest Preserve is designated as \"forever wild\" in the NY constitution. Following all DEC trail uses, it's possible to ride in a big loop and end up where you started on a combination of paved roads, rough doubletrack trails, and hilly gravel roads. Along the way you can camp every night in the woods away from the noisy public campgrounds. Plan your next bikepacking adventure in the Catskill Mountains. <\/p>"
-          }
-        },
-        "button_wBVByr": {
-          "type": "button",
-          "settings": {
-            "button_label": "Catskills Grand Loop bikepacking route",
-            "button_link": "shopify:\/\/pages\/catskills-grand-loop-bikepacking-route",
-            "button_style_secondary": false,
-            "button_new_tab": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false,
-            "button_new_tab_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_bMYjFx",
-        "text_rHzAgr",
-        "button_wBVByr"
-      ],
-      "name": "Bikepacking block",
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "left",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 8,
-        "padding_bottom": 52
-      }
-    },
-    "lbt_support_image_BmkUzB": {
-      "type": "LBT-SupportImage",
-      "name": "Bikepacking SupportImage",
-      "settings": {
-        "image": "shopify:\/\/shop_images\/4_87afcf4c-4543-4bad-a6ca-7d005e744ba8.jpg",
-        "photo_credit": "",
-        "color_scheme": ""
       }
     },
     "lbt_newsletter_zRitaK": {
@@ -320,7 +327,7 @@
         "paragraph_t34nPC": {
           "type": "paragraph",
           "settings": {
-            "text": "<p>Be the first to know about social rides and receive calendars of bikepacking and cycling events in the Catskills and Taconics<\/p>"
+            "text": "<p>Be the first to know about social rides and receive calendars of bikepacking and cycling events in the Catskills and Taconics</p>"
           }
         }
       },
@@ -335,12 +342,21 @@
         "padding_bottom": 12
       }
     },
+    "lbt_support_image_BmkUzB": {
+      "type": "LBT-SupportImage",
+      "name": "Bikepacking SupportImage",
+      "settings": {
+        "image": "shopify://shop_images/NewsletterSupport.jpg",
+        "photo_credit": "",
+        "color_scheme": ""
+      }
+    },
     "lbt_support_image_2_HYUhqk": {
       "type": "LBT-SupportImage-2",
       "disabled": true,
       "name": "LBT SupportImage-2",
       "settings": {
-        "image": "shopify:\/\/shop_images\/Website_Hero_Image_169.jpg",
+        "image": "shopify://shop_images/Website_Hero_Image_169.jpg",
         "photo_credit": "",
         "color_scheme": ""
       }
@@ -350,7 +366,7 @@
       "disabled": true,
       "name": "LBT SupportImage-3",
       "settings": {
-        "image": "shopify:\/\/shop_images\/11.jpg",
+        "image": "shopify://shop_images/11.jpg",
         "photo_credit": "",
         "color_scheme": ""
       }
@@ -360,7 +376,7 @@
       "disabled": true,
       "name": "LBT SupportImage-4",
       "settings": {
-        "image": "shopify:\/\/shop_images\/4.jpg",
+        "image": "shopify://shop_images/4.jpg",
         "photo_credit": "",
         "color_scheme": ""
       }
@@ -370,49 +386,8 @@
       "disabled": true,
       "name": "LBT SupportImage-5",
       "settings": {
-        "image": "shopify:\/\/shop_images\/27956edf-137b-4c60-8528-6a9bfdb5d641.jpg",
+        "image": "shopify://shop_images/27956edf-137b-4c60-8528-6a9bfdb5d641.jpg",
         "photo_credit": "",
-        "color_scheme": ""
-      }
-    },
-    "lbt_reviews_YB8XcB": {
-      "type": "LBT-Testimonials",
-      "blocks": {
-        "column_nPdM9n": {
-          "type": "column",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/PXL_20250503_190007809.RAW-01.COVER_-_Edited.jpg",
-            "name": "Henry",
-            "copy": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-          }
-        },
-        "column_CNXxxx": {
-          "type": "column",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/PXL_20250503_190007809.RAW-01.COVER_-_Edited.jpg",
-            "name": "Henry",
-            "copy": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-          }
-        },
-        "column_QapUCM": {
-          "type": "column",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/PXL_20250503_190007809.RAW-01.COVER_-_Edited.jpg",
-            "name": "Henry",
-            "copy": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-          }
-        }
-      },
-      "block_order": [
-        "column_nPdM9n",
-        "column_CNXxxx",
-        "column_QapUCM"
-      ],
-      "disabled": true,
-      "name": "LBT Reviews",
-      "settings": {
-        "headline": "What People are Saying",
-        "copy": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
         "color_scheme": ""
       }
     },
@@ -422,8 +397,8 @@
       "name": "LBT RWGPS",
       "settings": {
         "headline": "RIDE",
-        "copy": "This is a train-accessible route from the Amtrak station in Hudson, NY and from the Amtrak\/MetroNorth station in Poughkeepsie, NY. The Catskills Grand Loop is a complete clockwise loop that averages out to 900ft of climbing and 900ft of descending per 10 miles of distance. Catskills Grand Loop is quite scenic and you feel close to the mountains and close to nature. In addition to hiking, there are a couple of opportunities for swimming along the way. For the anglers, there is ample opportunity for trout fishing in the Willowemoc and Beaverkill creeks. Near the start\/end is Roundtopia mountain bike trails for some extracurricular riding and early on you really ought to stop at the giant earthwork sculpture grounds Opus 40. The route is best experienced in Summer through early Fall when it’s 50% shaded.",
-        "RWGPS_embed": "<iframe src=\"https:\/\/ridewithgps.com\/embeds?type=route&amp;id=51606587&amp;sampleGraph=true\" style=\"width: 1px; min-width: 100%; height: 700px; border: none;\" scrolling=\"no\"><\/iframe>",
+        "copy": "This is a train-accessible route from the Amtrak station in Hudson, NY and from the Amtrak/MetroNorth station in Poughkeepsie, NY. The Catskills Grand Loop is a complete clockwise loop that averages out to 900ft of climbing and 900ft of descending per 10 miles of distance. Catskills Grand Loop is quite scenic and you feel close to the mountains and close to nature. In addition to hiking, there are a couple of opportunities for swimming along the way. For the anglers, there is ample opportunity for trout fishing in the Willowemoc and Beaverkill creeks. Near the start/end is Roundtopia mountain bike trails for some extracurricular riding and early on you really ought to stop at the giant earthwork sculpture grounds Opus 40. The route is best experienced in Summer through early Fall when it’s 50% shaded.",
+        "RWGPS_embed": "<iframe src=\"https://ridewithgps.com/embeds?type=route&amp;id=51606587&amp;sampleGraph=true\" style=\"width: 1px; min-width: 100%; height: 700px; border: none;\" scrolling=\"no\"></iframe>",
         "color_scheme": "scheme-97888ef9-948c-4574-be66-7bf40393832c"
       }
     },
@@ -448,7 +423,7 @@
         "copy": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
         "buttonLabel": "Test Label right here",
         "buttonLink": "",
-        "image": "shopify:\/\/shop_images\/PXL_20250720_185329100.RAW-01.COVER_-_Edited.jpg",
+        "image": "shopify://shop_images/PXL_20250720_185329100.RAW-01.COVER_-_Edited.jpg",
         "color_scheme": "scheme-3"
       }
     },
@@ -465,19 +440,19 @@
     "lbt_headline_block_EWYMiR",
     "lbt_hero_image_V4T6WN",
     "rich_text_b4hXqL",
+    "lbt_hero_image_WAJ7XV",
+    "rich_text_LWqzVj",
     "featured_collection_eW8kcY",
-    "rich_text_NwyAVH",
+    "custom_liquid_YgBBkx",
+    "multicolumn_RKiLyY",
+    "lbt_reviews_YB8XcB",
     "image_with_text_yHM6rY",
-    "rich_text_jG6bdL",
-    "lbt_support_image_V8TtrJ",
-    "rich_text_BHJpFJ",
-    "lbt_support_image_BmkUzB",
     "lbt_newsletter_zRitaK",
+    "lbt_support_image_BmkUzB",
     "lbt_support_image_2_HYUhqk",
     "lbt_support_image_3_txTTi6",
     "lbt_support_image_4_tHQrNQ",
     "lbt_support_image_5_J9ej7V",
-    "lbt_reviews_YB8XcB",
     "lbt_rwgps_hWDhXL",
     "lbt_rotation_cta_alt_TtCbpL",
     "lbt_rotation_cta_JRGmBa",

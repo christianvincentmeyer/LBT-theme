@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
@@ -20,6 +29,7 @@
         },
         "inventory_Kh4D3G": {
           "type": "inventory",
+          "disabled": true,
           "settings": {
             "text_style": "body",
             "inventory_threshold": 10,
@@ -92,14 +102,14 @@
         "text_LmYBLp": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>If this trip isn't for you, check out our other trips<\/strong><\/p>"
+            "text": "<p><strong>If this trip isn't for you, check out our other trips</strong></p>"
           }
         },
         "button_LTNRaW": {
           "type": "button",
           "settings": {
-            "button_label": "2026 calendar",
-            "button_link": "shopify:\/\/collections\/2026-trips",
+            "button_label": "2027 calendar",
+            "button_link": "shopify://collections/2027-trips",
             "button_style_secondary": false,
             "button_new_tab": false,
             "button_label_2": "",
