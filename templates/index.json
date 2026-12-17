@@ -107,7 +107,7 @@
           "type": "button",
           "settings": {
             "button_label": "See the Rides",
-            "button_link": "shopify://collections/comfy-camping-trips",
+            "button_link": "shopify://collections/rustic-hilly-bikepacking",
             "button_style_secondary": false,
             "button_new_tab": false,
             "button_label_2": "",
