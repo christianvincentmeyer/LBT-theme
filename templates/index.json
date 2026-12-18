@@ -100,7 +100,7 @@
         "text_hcfCDt": {
           "type": "text",
           "settings": {
-            "text": "<p>Ride a little further, climb bigger hills, and enjoy primitive camping on these overnight trips. We aren't completely roughing it because each day will include a resupply stop in town.</p>"
+            "text": "<p>Ride a little further, climb bigger hills, and enjoy dispersed camping on these overnight trips. We aren't completely roughing it because each day is built around a resupply stop in town.</p>"
           }
         },
         "button_rzFbA6": {
@@ -137,7 +137,7 @@
       "settings": {
         "title": "2027 Season",
         "heading_size": "h1",
-        "description": "<p>Check out each unique trip and find the one that's best for you (and your friends)</p>",
+        "description": "<p>Check out each unique trip and find the one that's best for you</p>",
         "show_description": false,
         "description_style": "body",
         "collection": "2027-trips",
@@ -195,7 +195,7 @@
           "type": "column",
           "settings": {
             "title": "Matt",
-            "text": "<p>“If you are looking to go on a bike packing trip in Eastern New York, Tyler and Lichen Bike Tours should be you first choice! During the trip, Tyler's calm, confident, easy-going, and inclusive demeanor help make strangers feel like instant long time friends. I had a blast and Tyler helped make sure my first trip was a successes and a core memory!”</p>",
+            "text": "<p>“If you are looking to go on a bikepacking trip in Northeast US, Tyler and Lichen Bike Tours should be you first choice! During the trip, Tyler's calm, confident, easy-going, and inclusive demeanor help make strangers feel like instant longtime friends. I had a blast and Tyler helped make sure my first trip was a success and a core memory!”</p>",
             "link_label": "",
             "link": ""
           }
